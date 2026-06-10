@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-10T10:46:23.633368+00:00",
+  "generated_at": "2026-06-10T11:23:40.448431+00:00",
   "views": [
     {
       "id": "anomaly_detection",
@@ -20,7 +20,428 @@
         "PSM"
       ],
       "subcolumns": [],
-      "models": []
+      "models": [
+        {
+          "name": "DLinear (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "SMD": {
+                "avg": {
+                  "f1": {
+                    "mean": 77.1,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 83.62,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 71.52,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "MSL": {
+                "avg": {
+                  "f1": {
+                    "mean": 84.88,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 84.34,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 85.42,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SMAP": {
+                "avg": {
+                  "f1": {
+                    "mean": 69.26,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 92.32,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 55.41,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SWaT": {
+                "avg": {
+                  "f1": {
+                    "mean": 87.52,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 80.91,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 95.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PSM": {
+                "avg": {
+                  "f1": {
+                    "mean": 93.55,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 98.28,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 89.26,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Autoformer (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "SMD": {
+                "avg": {
+                  "f1": {
+                    "mean": 85.11,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 88.06,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 82.35,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "MSL": {
+                "avg": {
+                  "f1": {
+                    "mean": 79.05,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 77.27,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 80.92,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SMAP": {
+                "avg": {
+                  "f1": {
+                    "mean": 71.12,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 90.4,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 58.62,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SWaT": {
+                "avg": {
+                  "f1": {
+                    "mean": 92.74,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 89.85,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 95.81,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PSM": {
+                "avg": {
+                  "f1": {
+                    "mean": 93.29,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 99.08,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 88.15,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "FEDformer (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "SMD": {
+                "avg": {
+                  "f1": {
+                    "mean": 85.08,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 87.95,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 82.39,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "MSL": {
+                "avg": {
+                  "f1": {
+                    "mean": 78.57,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 77.14,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 80.07,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SMAP": {
+                "avg": {
+                  "f1": {
+                    "mean": 70.76,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 90.47,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 58.1,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SWaT": {
+                "avg": {
+                  "f1": {
+                    "mean": 93.19,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 90.17,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 96.42,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PSM": {
+                "avg": {
+                  "f1": {
+                    "mean": 97.23,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 97.31,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 97.16,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "TimesNet (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "SMD": {
+                "avg": {
+                  "f1": {
+                    "mean": 85.12,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 87.76,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 82.63,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "MSL": {
+                "avg": {
+                  "f1": {
+                    "mean": 84.18,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 82.97,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 85.42,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SMAP": {
+                "avg": {
+                  "f1": {
+                    "mean": 70.85,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 91.5,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 57.8,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SWaT": {
+                "avg": {
+                  "f1": {
+                    "mean": 92.1,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 88.31,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 96.24,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PSM": {
+                "avg": {
+                  "f1": {
+                    "mean": 95.21,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "precision": {
+                    "mean": 98.22,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "recall": {
+                    "mean": 92.21,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "imputation",
@@ -46,7 +467,1154 @@
         "0.375",
         "0.5"
       ],
-      "models": []
+      "models": [
+        {
+          "name": "TimesNet (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.159,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.057,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.178,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.069,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.196,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.084,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.215,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.102,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.187,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.078,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.13,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.04,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.141,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.046,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.151,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.052,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.162,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.06,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.146,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.0495,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.092,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.019,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.101,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.023,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.111,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.029,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.124,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.036,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.107,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.02675,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.08,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.018,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.085,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.02,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.091,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.023,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.098,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.026,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.0885,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.02175,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.202,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.085,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.206,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.089,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.213,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.094,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.221,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.1,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2105,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.092,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.045,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.025,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.052,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.029,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.057,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.031,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.062,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.034,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.054,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.029750000000000002,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DLinear (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.267,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.151,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.292,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.18,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.318,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.215,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.347,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.257,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.306,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.20074999999999998,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.216,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.1,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.247,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.127,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.276,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.158,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.299,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.183,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2595,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.14200000000000002,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.162,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.058,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.193,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.08,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.219,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.103,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.248,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.132,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.20550000000000002,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.09325,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.166,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.062,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.196,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.085,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.222,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.106,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.247,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.131,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.20775,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.096,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.214,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.092,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.247,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.118,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.276,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.144,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.305,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.175,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2605,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.13224999999999998,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.084,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.039,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.103,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.048,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.117,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.057,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.134,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.066,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.1095,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.052500000000000005,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Autoformer (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.182,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.074,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.203,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.09,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.222,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.109,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.248,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.137,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.21375,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.10250000000000001,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.138,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.044,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.149,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.05,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.163,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.06,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.173,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.068,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.15575,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.0555,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.124,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.034,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.144,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.046,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.161,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.057,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.174,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.067,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.15075,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.051000000000000004,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.092,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.023,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.101,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.026,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.108,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.03,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.119,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.035,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.105,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.0285,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.21,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.089,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.22,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.096,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.229,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.104,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.239,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.113,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2245,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.1005,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "0.125": {
+                  "mae": {
+                    "mean": 0.047,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.026,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.25": {
+                  "mae": {
+                    "mean": 0.054,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.03,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.375": {
+                  "mae": {
+                    "mean": 0.06,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.032,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "0.5": {
+                  "mae": {
+                    "mean": 0.067,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.037,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.057,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.03125,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "irregular_classification",
@@ -165,6 +1733,42 @@
           }
         },
         {
+          "name": "Informer",
+          "source_type": "local_run",
+          "citation": "",
+          "url": "",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "192": {
+                  "mae": {
+                    "mean": 0.8333830237388611,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.103980541229248,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.8333830237388611,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.103980541229248,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
           "name": "iTransformer",
           "source_type": "local_run",
           "citation": "",
@@ -184,16 +1788,2076 @@
                     "n_seeds": 5
                   }
                 },
-                "avg": {
+                "192": {
                   "mae": {
-                    "mean": 0.4191119074821472,
-                    "std": 0.002535160428264618,
+                    "mean": 0.4470736086368561,
+                    "std": 0.004710341946472459,
                     "n_seeds": 5
                   },
                   "mse": {
-                    "mean": 0.40628503561019896,
-                    "std": 0.0071037954917095,
+                    "mean": 0.4531199336051941,
+                    "std": 0.00646289487245613,
                     "n_seeds": 5
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.4683197021484375,
+                    "std": 0.0032064918329633933,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.4978635489940643,
+                    "std": 0.0044202409455637425,
+                    "n_seeds": 5
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.49619967738787335,
+                    "std": 0.005932008940381455,
+                    "n_seeds": 3
+                  },
+                  "mse": {
+                    "mean": 0.5175288716952006,
+                    "std": 0.012106734792579538,
+                    "n_seeds": 3
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.45767622391382856,
+                    "std": 0.004303622880590353,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.4686993474761645,
+                    "std": 0.008036548977564097,
+                    "n_seeds": 5
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DLinear (paper)",
+          "source_type": "paper",
+          "citation": "Zeng et al., Are Transformers Effective for Time Series Forecasting?, AAAI 2023 / LTSF-Linear benchmark table",
+          "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/LTSF-Benchmark.md",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.399,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.375,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.416,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.405,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.443,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.439,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.49,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.472,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.437,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.42275,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.353,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.289,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.418,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.383,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.465,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.448,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.551,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.605,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.44675,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.43125,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.343,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.299,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.365,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.335,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.386,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.369,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.421,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.425,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.37875000000000003,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.357,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.26,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.167,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.303,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.224,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.342,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.281,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.421,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.397,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.3315,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.26725,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "96": {
+                  "mae": {
+                    "mean": 0.237,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.141,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.248,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.154,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.265,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.171,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.297,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.21,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.26175,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.16899999999999998,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "96": {
+                  "mae": {
+                    "mean": 0.232,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.182,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.269,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.225,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.301,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.271,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.348,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.338,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2875,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.254,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Traffic": {
+                "96": {
+                  "mae": {
+                    "mean": 0.279,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.41,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.284,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.423,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.29,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.435,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.307,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.464,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.29,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.433,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ExchangeRate": {
+                "96": {
+                  "mae": {
+                    "mean": 0.208,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.089,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.18,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.415,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.331,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.78,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.033,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.42575,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.40825,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "NLinear (paper)",
+          "source_type": "paper",
+          "citation": "Zeng et al., Are Transformers Effective for Time Series Forecasting?, AAAI 2023 / LTSF-Linear benchmark table",
+          "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/LTSF-Benchmark.md",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.394,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.374,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.415,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.408,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.427,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.429,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.453,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.44,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.42225,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.41275,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.338,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.277,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.381,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.344,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.4,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.357,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.436,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.394,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.38875000000000004,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.34299999999999997,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.348,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.306,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.375,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.349,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.388,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.375,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.422,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.433,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.38325,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.36575,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.255,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.167,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.293,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.221,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.327,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.274,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.384,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.368,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.31475,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.2575,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "96": {
+                  "mae": {
+                    "mean": 0.237,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.14,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.249,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.153,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.267,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.169,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.301,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.203,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.2635,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.16625,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "96": {
+                  "mae": {
+                    "mean": 0.237,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.176,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.282,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.22,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.319,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.265,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.362,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.323,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.246,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Traffic": {
+                "96": {
+                  "mae": {
+                    "mean": 0.282,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.41,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.287,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.423,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.296,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.436,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.315,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.466,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.295,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.43374999999999997,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ExchangeRate": {
+                "96": {
+                  "mae": {
+                    "mean": 0.203,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.081,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.293,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.157,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.414,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.305,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.601,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.643,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.37775,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.2965,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Autoformer (paper)",
+          "source_type": "paper",
+          "citation": "Zeng et al., Are Transformers Effective for Time Series Forecasting?, AAAI 2023 / LTSF-Linear benchmark table",
+          "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/LTSF-Benchmark.md",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.459,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.449,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.482,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.5,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.496,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.521,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.512,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.514,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.48725,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.496,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.397,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.358,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.452,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.456,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.486,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.482,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.511,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.515,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.4615,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.45275,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.475,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.505,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.496,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.553,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.537,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.621,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.561,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.671,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.51725,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.5875,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.339,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.255,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.34,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.281,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.372,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.339,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.432,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.433,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.37075,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.327,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "96": {
+                  "mae": {
+                    "mean": 0.317,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.201,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.334,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.222,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.338,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.231,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.361,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.254,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.3375,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.227,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "96": {
+                  "mae": {
+                    "mean": 0.336,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.266,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.367,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.307,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.395,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.359,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.428,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.419,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.3815,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.33775,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Traffic": {
+                "96": {
+                  "mae": {
+                    "mean": 0.388,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.613,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.382,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.616,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.337,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.622,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.408,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.66,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.37875000000000003,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.62775,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ExchangeRate": {
+                "96": {
+                  "mae": {
+                    "mean": 0.323,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.197,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.369,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.524,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.509,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.941,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.447,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.53925,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.6132500000000001,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Informer (paper)",
+          "source_type": "paper",
+          "citation": "Zeng et al., Are Transformers Effective for Time Series Forecasting?, AAAI 2023 / LTSF-Linear benchmark table",
+          "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/LTSF-Benchmark.md",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.713,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.865,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.792,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.008,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.809,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.107,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.865,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.181,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.7947500000000001,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.04025,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTh2": {
+                "96": {
+                  "mae": {
+                    "mean": 1.525,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 3.755,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 1.931,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 5.602,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 1.835,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 4.721,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 1.625,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 3.647,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 1.729,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 4.43125,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.571,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.672,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.669,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.795,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.871,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.212,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.823,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.166,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.7335,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.9612499999999999,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ETTm2": {
+                "96": {
+                  "mae": {
+                    "mean": 0.453,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.365,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.563,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.533,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.887,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.363,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 1.338,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 3.379,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.81025,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.41,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Electricity": {
+                "96": {
+                  "mae": {
+                    "mean": 0.368,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.274,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.386,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.296,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.394,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.439,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.373,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.39675,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.31074999999999997,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Weather": {
+                "96": {
+                  "mae": {
+                    "mean": 0.384,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.3,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.544,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.598,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.523,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.578,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.741,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.059,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.548,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.6337499999999999,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Traffic": {
+                "96": {
+                  "mae": {
+                    "mean": 0.391,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.719,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.379,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.696,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.42,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.777,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.472,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.864,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.4155,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.764,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "ExchangeRate": {
+                "96": {
+                  "mae": {
+                    "mean": 0.752,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 0.847,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.895,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.204,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 1.036,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.672,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 1.31,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 2.478,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.9982500000000001,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  },
+                  "mse": {
+                    "mean": 1.5502500000000001,
+                    "std": 0.0,
+                    "n_seeds": 1
                   }
                 }
               }
@@ -247,7 +3911,227 @@
         "UWaveGestureLibrary"
       ],
       "subcolumns": [],
-      "models": []
+      "models": [
+        {
+          "name": "Rocket (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "EthanolConcentration": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.452,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "FaceDetection": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.647,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Handwriting": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.588,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Heartbeat": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.756,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "JapaneseVowels": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.962,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PEMS-SF": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.751,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SelfRegulationSCP1": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.908,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DLinear (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "EthanolConcentration": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.326,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "FaceDetection": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.68,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Handwriting": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.27,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Heartbeat": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.751,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "JapaneseVowels": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.962,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PEMS-SF": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.751,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SelfRegulationSCP1": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.873,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "TimesNet (paper)",
+          "source_type": "paper",
+          "citation": "Wu et al., TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis, ICLR 2023",
+          "url": "https://ar5iv.labs.arxiv.org/html/2210.02186",
+          "results": {
+            "InputWindow96": {
+              "EthanolConcentration": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.357,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "FaceDetection": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.686,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Handwriting": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.321,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "Heartbeat": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.78,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "JapaneseVowels": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.984,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "PEMS-SF": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.896,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              },
+              "SelfRegulationSCP1": {
+                "avg": {
+                  "accuracy": {
+                    "mean": 0.918,
+                    "std": 0.0,
+                    "n_seeds": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "schema": {
