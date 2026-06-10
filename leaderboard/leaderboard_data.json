@@ -1,0 +1,312 @@
+{
+  "generated_at": "2026-06-10T10:46:23.633368+00:00",
+  "views": [
+    {
+      "id": "anomaly_detection",
+      "display_name": "Anomaly Detection",
+      "primary_metrics": [
+        "f1",
+        "precision",
+        "recall"
+      ],
+      "variants": [
+        "InputWindow96"
+      ],
+      "datasets": [
+        "SMD",
+        "MSL",
+        "SMAP",
+        "SWaT",
+        "PSM"
+      ],
+      "subcolumns": [],
+      "models": []
+    },
+    {
+      "id": "imputation",
+      "display_name": "Imputation",
+      "primary_metrics": [
+        "mse",
+        "mae"
+      ],
+      "variants": [
+        "InputWindow96"
+      ],
+      "datasets": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2",
+        "Electricity",
+        "Weather"
+      ],
+      "subcolumns": [
+        "0.125",
+        "0.25",
+        "0.375",
+        "0.5"
+      ],
+      "models": []
+    },
+    {
+      "id": "irregular_classification",
+      "display_name": "Irregular Classification",
+      "primary_metrics": [
+        "accuracy"
+      ],
+      "variants": [
+        "Default"
+      ],
+      "datasets": [
+        "PhysioNet2012",
+        "PhysioNet2019"
+      ],
+      "subcolumns": [],
+      "models": []
+    },
+    {
+      "id": "long_term_forecast",
+      "display_name": "Long-Term Forecast",
+      "primary_metrics": [
+        "mse",
+        "mae"
+      ],
+      "variants": [
+        "InputWindow96",
+        "InputWindow336"
+      ],
+      "datasets": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2",
+        "Electricity",
+        "Weather",
+        "Traffic",
+        "ExchangeRate"
+      ],
+      "subcolumns": [
+        "96",
+        "192",
+        "336",
+        "720"
+      ],
+      "models": [
+        {
+          "name": "DLinear",
+          "source_type": "local_run",
+          "citation": "",
+          "url": "",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.4045993506908417,
+                    "std": 0.0009874698141847894,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.39047386646270754,
+                    "std": 0.0008826006904784436,
+                    "n_seeds": 5
+                  }
+                },
+                "192": {
+                  "mae": {
+                    "mean": 0.4621350646018982,
+                    "std": 0.0004151782938489095,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.460555899143219,
+                    "std": 0.0003718228946877271,
+                    "n_seeds": 5
+                  }
+                },
+                "336": {
+                  "mae": {
+                    "mean": 0.4647503912448883,
+                    "std": 1.1680392850705954e-05,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.48651074767112734,
+                    "std": 7.428207183402616e-06,
+                    "n_seeds": 5
+                  }
+                },
+                "720": {
+                  "mae": {
+                    "mean": 0.514797055721283,
+                    "std": 0.004400919197387613,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.5229124665260315,
+                    "std": 0.005643091658430558,
+                    "n_seeds": 5
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.4615704655647278,
+                    "std": 0.0022647127777668304,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.46511324495077133,
+                    "std": 0.0028618951276888835,
+                    "n_seeds": 5
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "iTransformer",
+          "source_type": "local_run",
+          "citation": "",
+          "url": "",
+          "results": {
+            "InputWindow96": {
+              "ETTh1": {
+                "96": {
+                  "mae": {
+                    "mean": 0.4191119074821472,
+                    "std": 0.002535160428264618,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.40628503561019896,
+                    "std": 0.0071037954917095,
+                    "n_seeds": 5
+                  }
+                },
+                "avg": {
+                  "mae": {
+                    "mean": 0.4191119074821472,
+                    "std": 0.002535160428264618,
+                    "n_seeds": 5
+                  },
+                  "mse": {
+                    "mean": 0.40628503561019896,
+                    "std": 0.0071037954917095,
+                    "n_seeds": 5
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "short_term_forecast",
+      "display_name": "Short-Term Forecast",
+      "primary_metrics": [
+        "mase",
+        "mape"
+      ],
+      "variants": [
+        "InputWindow96"
+      ],
+      "datasets": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2"
+      ],
+      "subcolumns": [
+        "24",
+        "48",
+        "96"
+      ],
+      "models": []
+    },
+    {
+      "id": "uea_classification",
+      "display_name": "UEA Classification",
+      "primary_metrics": [
+        "accuracy"
+      ],
+      "variants": [
+        "InputWindow96"
+      ],
+      "datasets": [
+        "EthanolConcentration",
+        "FaceDetection",
+        "Handwriting",
+        "Heartbeat",
+        "JapaneseVowels",
+        "PEMS-SF",
+        "SelfRegulationSCP1",
+        "SelfRegulationSCP2",
+        "SpokenArabicDigits",
+        "UWaveGestureLibrary"
+      ],
+      "subcolumns": [],
+      "models": []
+    }
+  ],
+  "schema": {
+    "views": [
+      "anomaly_detection",
+      "imputation",
+      "irregular_classification",
+      "long_term_forecast",
+      "short_term_forecast",
+      "uea_classification"
+    ],
+    "datasets_by_view": {
+      "anomaly_detection": [
+        "SMD",
+        "MSL",
+        "SMAP",
+        "SWaT",
+        "PSM"
+      ],
+      "imputation": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2",
+        "Electricity",
+        "Weather"
+      ],
+      "irregular_classification": [
+        "PhysioNet2012",
+        "PhysioNet2019"
+      ],
+      "long_term_forecast": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2",
+        "Electricity",
+        "Weather",
+        "Traffic",
+        "ExchangeRate"
+      ],
+      "short_term_forecast": [
+        "ETTh1",
+        "ETTh2",
+        "ETTm1",
+        "ETTm2"
+      ],
+      "uea_classification": [
+        "EthanolConcentration",
+        "FaceDetection",
+        "Handwriting",
+        "Heartbeat",
+        "JapaneseVowels",
+        "PEMS-SF",
+        "SelfRegulationSCP1",
+        "SelfRegulationSCP2",
+        "SpokenArabicDigits",
+        "UWaveGestureLibrary"
+      ]
+    }
+  }
+}
